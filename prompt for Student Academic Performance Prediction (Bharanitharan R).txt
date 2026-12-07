@@ -1,0 +1,6 @@
+prompt for  Student Academic Performance Prediction
+
+give code for this it can similar with related content also its make different also i use colab also work this code and its correct output
+conntect the code with python and code i will be simple and diiferent way present give it simple.
+
+i upload but i want if any chance in colab in will chance in power bi or what and tell the process to connect with colab and power bi
